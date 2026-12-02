@@ -1,18 +1,18 @@
-# 3D AETHER SIEGE · 星际围攻
+# STELLAR SIEGE 3D · 星际围攻
 
 一个用 **Python + Ursina + Panda3D** 写的单人太空飞行射击游戏。母星被死星炮击后，你驾驶战机冲进银河，穿越星云、击伤歼星舰，最后做出选择：降落新世界，还是把船开进黑洞。
 
-<h2 align="center"><a href="https://github.com/JasonHui81/3d-aether-siege/releases/latest/download/StellarSiege3D-Portable.zip">⬇ 立即下载 星际围攻（Windows 64 位 · 277.9 MB）</a></h2>
+<h2 align="center"><a href="https://github.com/JasonHui81/stellar-siege-3d/releases/latest/download/StellarSiege3D-Portable.zip">⬇ 立即下载 星际围攻（Windows 64 位 · 286.7 MB）</a></h2>
 
 <p align="center">
-  <a href="https://jasonhui81.github.io/3d-aether-siege/"><img alt="官网" src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-%E6%98%9F%E9%99%85%E5%9B%B4%E6%94%BB%203D-5ee7ff?style=for-the-badge"></a>
-  <a href="https://github.com/JasonHui81/3d-aether-siege/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-v80-ffb347?style=for-the-badge"></a>
+  <a href="https://jasonhui81.github.io/stellar-siege-3d/"><img alt="官网" src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-%E6%98%9F%E9%99%85%E5%9B%B4%E6%94%BB%203D-5ee7ff?style=for-the-badge"></a>
+  <a href="https://github.com/JasonHui81/stellar-siege-3d/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-v80-ffb347?style=for-the-badge"></a>
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-2ea043?style=for-the-badge">
 </p>
 
 ![实机画面（自动轮播）](assets/slideshow-2026.png)
 
-**任何人都能直接下**：不需要 GitHub 账号、不需要登录、不需要装 Python。点上面的按钮，浏览器就开始下载；解压后双击「启动游戏.bat」（包内已自带 Python，无需另装）即可开玩。
+**任何人都能直接下**：不需要 GitHub 账号、不需要登录、不需要装 Python。点上面的按钮，浏览器就开始下载；解压后双击「Stellar Siege 3D.exe」（包内已自带 Python，无需另装）即可开玩。
 
 <p align="center">
   <img src="assets/shot-nebula.jpg" width="32%"> <img src="assets/shot-gameplay.jpg" width="32%"> <img src="assets/shot-boss.jpg" width="32%">
@@ -24,11 +24,11 @@
 
 ## 三步开玩
 
-1. **下载**：点上面的「立即下载」，得到 `StellarSiege3D-Portable.zip`（277.9 MB）
+1. **下载**：点上面的「立即下载」，得到 `StellarSiege3D-Portable.zip`（286.7 MB）
 2. **解压**：解压到硬盘任意位置（不要在压缩包里直接双击运行）
-3. **启动**：双击 `启动游戏.bat`，等几秒就进游戏；包内已自带 Python 和全部依赖，无需安装
+3. **启动**：双击 `Stellar Siege 3D.exe`，等几秒就进游戏；包内已自带 Python 和全部依赖，无需安装
 
-打不开时用 `启动游戏-调试.bat`，它会保留命令行窗口把报错显示出来。
+如打不开，先确认压缩包已完整解压，再直接双击 `Stellar Siege 3D.exe`；仍失败可查看同目录的 `crash.log`。
 
 ## 最新版本 v80（2026-12-01 更新：完整便携包，内置 Python 运行时）
 
@@ -66,7 +66,7 @@ python stellar_siege_3d.py
 | 空格 | 冲刺（带无敌帧）；片头中 = 跳过片头 |
 | J | 悬停充能 |
 | Q / E / F | 治疗 / 喝水 / 进食 |
-| R | 护盾；结算画面 = 重开 |
+| R | 护盾（4 秒） |
 | P | 切换视角 |
 | 4 / 5 | 导弹 / 炸弹 |
 | K | 降落星球 |
